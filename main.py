@@ -1,3 +1,5 @@
+"""AI coworker one-liner: Q3 deck speed, hallucinated printer apology."""
+
 import os
 
 # Revised from 5 candidates scored against the judge brief (funny, brief,
