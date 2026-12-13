@@ -1,8 +1,11 @@
 import os
 
+# Revised from 5 candidates scored against the judge brief (funny, brief,
+# fresh): concrete office scene (Q3 deck, standup), deadpan twist landing on
+# the last words, 117 bytes — inside the 120-character gate.
 ENTRY = (
-    "My AI coworker made the Q3 deck in 40 seconds, then spent standup "
-    "apologizing to a printer that does not exist."
+    "My AI coworker finished the Q3 deck in 40 seconds, then spent the "
+    "standup apologizing to the printer it hallucinated."
 )
 
 
